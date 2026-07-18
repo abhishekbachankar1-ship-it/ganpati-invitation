@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  background: white;
+}
+
+/* -------------------- */
+/* Old Family Swiper Dots */
+/* -------------------- */
+
+.familySwiper .swiper-pagination {
+  margin-top: 25px;
+  position: relative;
+}
+
+.familySwiper .swiper-pagination-bullet {
+  width: 14px;
+  height: 14px;
+  background: #facc15;
+  opacity: 0.5;
+  margin: 0 8px !important;
+  transition: 0.3s;
+}
+
+.familySwiper .swiper-pagination-bullet-active {
+  opacity: 1;
+  background: #ffd700;
+  transform: scale(1.4);
+}
+
+/* -------------------- */
+/* Premium Family Slider */
+/* -------------------- */
+
+.familySlider .swiper-button-next,
+.familySlider .swiper-button-prev{
+    width:70px;
+    height:70px;
+    background:#fff7eb;
+    border-radius:50%;
+    box-shadow:0 12px 30px rgba(0,0,0,.25);
+    color:#c89a1d;
+
+    top: 45% !important;      /* Move arrows up */
+    transform: translateY(-50%);
+}
+
+.familySlider .swiper-button-prev{
+    left: -90px;
+}
+
+.familySlider .swiper-button-next{
+    right: -90px;
+}
+
+.familySlider .swiper-button-next::after,
+.familySlider .swiper-button-prev::after {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.familySlider .swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.familySlider img {
+  display: block;
+}
+
+.familySlider .swiper-button-prev {
+  left: -35px;
+}
+
+.familySlider .swiper-button-next {
+  right: -35px;
+}
+
+@media (max-width: 768px) {
+  .familySlider .swiper-button-prev {
+    left: 10px;
+  }
+
+  .familySlider .swiper-button-next {
+    right: 10px;
+  }
+
+  .familySlider .swiper-button-next,
+  .familySlider .swiper-button-prev {
+    width: 50px;
+    height: 50px;
+  }
+
+  .familySlider .swiper-button-next::after,
+  .familySlider .swiper-button-prev::after {
+    font-size: 20px;
+  }
+}
